@@ -1,4 +1,4 @@
-package com.github.matheuscslago.topicos.collections.ProcessamentoEstoque;
+package com.github.matheuscslago.topicos.collections.processamentoEstoque;
 
 import java.util.Objects;
 
