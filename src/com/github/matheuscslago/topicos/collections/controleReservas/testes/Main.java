@@ -30,6 +30,10 @@ public class Main {
             executor.ordenarPorDuracao();
             executor.exibirLista();
 
+            System.out.println("\nBuscando reserva por posição");
+            executor.ordenar();
+            System.out.println(executor.buscarReserva(r1));
+
             System.out.println("\nNovo Limite de Duração [5]");
             executor.limpar();
             executor.exibirLista();
